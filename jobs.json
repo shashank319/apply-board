@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T19:01:15.831Z",
-  "count": 203,
+  "generatedAt": "2026-12-06T18:59:28.170Z",
+  "count": 202,
   "keepDays": 14,
   "filters": {
     "dotnet": "title or description contains .net/dotnet/asp.net",
@@ -5052,31 +5052,6 @@
         "Responsive Web Design"
       ],
       "description": "Responsibilities Convert business requirements into scalable and maintainable technical solutions. Design, develop, and maintain highly responsive web applications using Vue.js. Build reusable UI components and front-end libraries for future use. Integrate front-end applications with backend APIs and web services. Coll…"
-    },
-    {
-      "id": "job_ib7ow9",
-      "url": "https://www.linkedin.com/jobs/view/software-engineer-at-modis-4493145989",
-      "title": "Software Engineer",
-      "company": "Modis",
-      "location": "Harleysville, Pennsylvania, United States",
-      "city": "Harleysville",
-      "region": "Pennsylvania",
-      "arrangement": "On-site",
-      "employmentType": "CONTRACTOR",
-      "rate": "$45 – $55/hr",
-      "datePosted": "2026-11-22T05:46:40",
-      "seniority": "Mid-Senior level",
-      "skills": [
-        "Embedded Software Development",
-        "C",
-        "C++",
-        "Embedded C",
-        "Firmware Development",
-        "Real-Time Systems",
-        "DO-178C",
-        "IBM DOORS"
-      ],
-      "description": "Modis is seeking a Software Engineer for a Contract to hire job with a client in Harleysville, PA. The ideal candidate will contribute to the design, development, testing, and maintenance of high-reliability airborne power distribution systems while collaborating closely with hardware and engineering teams to deliver r…"
     }
   ]
 }
