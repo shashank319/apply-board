@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T15:39:39.746Z",
-  "count": 256,
+  "generatedAt": "2026-12-20T15:55:26.304Z",
+  "count": 255,
   "keepDays": 14,
   "filters": {
     "dotnet": "title or description contains .net/dotnet/asp.net",
@@ -13,6 +13,31 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1d2h8s7",
+      "url": "https://www.linkedin.com/jobs/view/apigee-developer-net-at-aroha-technologies-inc-4503398594",
+      "title": "Apigee Developer - .Net",
+      "company": "Aroha Technologies, Inc",
+      "location": "Nashville, Tennessee, United States",
+      "city": "Nashville",
+      "region": "Tennessee",
+      "arrangement": "On-site",
+      "employmentType": "CONTRACTOR",
+      "rate": null,
+      "datePosted": "2026-12-20T08:21:49",
+      "seniority": "Entry level",
+      "skills": [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "Apigee",
+        "REST APIs",
+        "Microservices",
+        "OAuth 2.0",
+        "JWT"
+      ],
+      "description": "Job Title- Apigee Developer with .Net exp Job Location- Nashville, TN (5 days/week onsite) Skill Matrix- ROLE Skill Required Proficiency - On a scale of 1-5 (5 being the highest) Net Developer .Net 4 API 4 Apigee 4 Healthcare Provider 3 Using AI in SDLC 2 Job Description- We are looking for an experienced .NET, Apigee…"
+    },
     {
       "id": "job_14jrxig",
       "url": "https://www.linkedin.com/jobs/view/payment-solutions-consultant-at-clearview-4504344506",
@@ -6354,56 +6379,6 @@
         "Azure"
       ],
       "description": "Full Stack AI Engineer with 8+ years of experience building enterprise applications across React or Angular front ends, .NET/C# REST APIs and Azure cloud services. Skilled at integrating Azure OpenAI into HR and compensation platforms, including prompt engineering, grounding, response orchestration and AI guardrails. E…"
-    },
-    {
-      "id": "job_17dreit",
-      "url": "https://www.linkedin.com/jobs/view/senior-cloud-platform-engineer-at-motion-recruitment-4498899940",
-      "title": "Senior Cloud Platform Engineer",
-      "company": "Motion Recruitment",
-      "location": "Boston, Massachusetts, United States",
-      "city": "Boston",
-      "region": "Massachusetts",
-      "arrangement": "Remote",
-      "employmentType": "CONTRACTOR",
-      "rate": null,
-      "datePosted": "2026-12-05T17:27:32",
-      "seniority": "Mid-Senior level",
-      "skills": [
-        "AWS Cloud Engineering",
-        "AWS Architecture",
-        "Python",
-        "PowerShell",
-        "Bash/Shell Scripting",
-        "AWS IAM",
-        "Windows and Linux Administration",
-        "AWS Systems Manager"
-      ],
-      "description": "We’re hiring a Lead AWS Cloud Engineer for a fully remote contract-to-hire opportunity supporting an enterprise cloud team. The role is focused on hands-on AWS cloud engineering, automation, infrastructure, and SRE-style work across AWS environments, including CloudFormation, IAM, AWS SSM, cloud networking, scripting,…"
-    },
-    {
-      "id": "job_1owqbwz",
-      "url": "https://www.linkedin.com/jobs/view/full-stack-application-developer-at-cogent-infotech-4498909665",
-      "title": "Full Stack Application Developer",
-      "company": "COGENT Infotech",
-      "location": "Sacramento, California, United States",
-      "city": "Sacramento",
-      "region": "California",
-      "arrangement": "On-site",
-      "employmentType": "CONTRACTOR",
-      "rate": null,
-      "datePosted": "2026-12-05T16:24:10",
-      "seniority": "Mid-Senior level",
-      "skills": [
-        ".NET",
-        "ASP.NET Core Web API",
-        "C#",
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "HTML5",
-        "CSS3"
-      ],
-      "description": "About Cogent Infotech At Cogent Infotech, we believe in creating opportunities that empower individuals and transform organizations. With over 23 years of excellence in consulting and talent solutions, we pride ourselves on building inclusive workplaces and driving innovation in everything we do. Our diverse teams brin…"
     }
   ]
 }
